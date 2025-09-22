@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>drill</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+
+    <style>
+        body{
+            background-color: azure;
+        }
+        h1{
+            color: rgb(163, 183, 240);
+        }
+        button{
+            background-color: rgb(147, 192, 231);
+            color: whitesmoke;
+        }
+        .input{
+            background-color: rgb(147, 192, 231);
+            padding: 10px;
+            border-radius: 15px;
+            width: 250px;
+        }
+        .output1{
+            background-color: blanchedalmond;
+            width: 250px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+     <h1>Simple Average Finder</h1>
+     <br>
+
+    <div class="input">
+    <p>Score 1:</p>
+    <input type="number" id="input1" placeholder="Input" min="0" max="100"/>
+    <br>
+    <p>Score 2:</p>
+    <input type="number" id="input2" placeholder="Input" min="0" max="100"/>
+
+    <br><br>
+
+    <button type="button" py-click="avg">Compute Average</button>
+    </div>
+
+    <br><br>
+    <div class="output1" id="output1"></div>
+
+
+    <script type="py" src="main.py"></script>
+    </center>
+    
+</body>
+</html>
