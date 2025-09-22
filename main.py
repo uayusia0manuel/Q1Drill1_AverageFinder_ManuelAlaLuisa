@@ -1,5 +1,4 @@
-from pyscript import display 
-from js import document
+from pyscript import display, document
 
 def avg(e):
     num1 = float(document.getElementById("input1").value)
@@ -14,4 +13,5 @@ def avg(e):
         message = "Failed"
 
     #displays message
+
     display(f"Average: {avg_score} - {message}", target="output1")
